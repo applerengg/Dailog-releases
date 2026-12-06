@@ -1,0 +1,95 @@
+Dailog Personal Use License
+Copyright (c) 2026 applerengg (the author of Dailog). All rights reserved.
+
+By downloading, installing or using Dailog, you agree to these terms.
+
+1. Software
+"Software" means Dailog, including its installers, executables, the web
+application, documentation and related files officially published by the author.
+This license does not grant any rights to the source code.
+
+2. License Grant
+The author grants you a free, limited, non-exclusive, non-transferable,
+non-sublicensable and perpetual license to install and use the Software on
+devices you own or control, solely for personal, non-commercial use.
+"Personal, non-commercial use" means use by an individual for their own
+private purposes, not on behalf of a company or other organization, and not
+in connection with any business activity, professional service, or paid
+product or service.
+You may make copies of the Software only as needed to install, run and back
+it up for your own permitted use.
+
+3. Restrictions
+You may not:
+(a) redistribute, publish, share, sell, rent, lend or sublicense the Software,
+    or otherwise make it available to others, including through mirrors,
+    torrents, re-uploads or repackaged versions;
+(b) modify, adapt or translate the Software, or create derivative works
+    based on it;
+(c) reverse engineer, decompile or disassemble the Software;
+(d) remove or alter any copyright, trademark, license or other notices;
+(e) use the Software for any commercial purpose.
+Sharing a link to the official repository is permitted. Nothing in this
+section restricts any act that applicable law does not allow a copyright
+owner to prohibit.
+
+4. Public Repository
+Users of a public GitHub repository may have certain rights to view and fork
+its content under GitHub's Terms of Service. Such rights are limited to
+GitHub and do not grant any additional right to redistribute, modify or
+commercially use the Software.
+
+5. Ownership and Third-Party Components
+The Software is licensed, not sold. All intellectual property rights in the
+Software, except for third-party components, remain with the author.
+Third-party components remain the property of their respective rights holders
+and are licensed under their own terms, listed with their license texts in the
+third-party notices that come with the Software (Settings > About > Open source
+licenses, and third-party-notices.txt with each release).
+
+6. Your Data
+You retain all rights you have in the content you create or store with the
+Software. This license does not transfer ownership of your content to the
+author. The author does not receive your content. The Software contacts GitHub
+only to check for updates and notices. You are responsible for keeping backups
+of your data.
+
+7. Discontinuation and Future Versions
+The author may change, withdraw or stop distributing any free version of the
+Software at any time, and may release future versions under different terms,
+including paid or commercial licenses. Such changes do not affect the license
+for versions you have lawfully obtained under this license, as long as you
+continue to comply with its terms. The author has no obligation to provide
+updates, maintenance, support or continued compatibility.
+
+8. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NON-INFRINGEMENT.
+
+9. Limitation of Liability
+To the maximum extent permitted by applicable law, the author is not liable
+for any damages arising out of or in connection with the use of or inability
+to use the Software, including loss of data, profits or business
+interruption. Nothing in this license excludes or limits liability where
+such exclusion or limitation is not permitted by applicable law.
+
+10. Trademarks
+This license grants no right to use the name "Dailog" or its logos.
+
+11. Termination
+This license terminates automatically if you breach any of its terms. Upon
+termination you must stop using the Software and delete all copies in your
+possession, except where applicable law provides otherwise. Sections 5, 6,
+8, 9, 10 and 12 survive termination.
+
+12. Governing Law
+This license is governed by the laws of the Republic of Türkiye. Any disputes
+shall be submitted to the competent courts and enforcement offices determined
+under applicable Turkish procedural law. Nothing in this section limits mandatory
+rules of applicable law, including consumer protection and jurisdiction rules.
+
+13. Rights Reserved
+All rights not expressly granted are reserved, including all commercial
+rights. Commercial use requires a separate written license from the author.
+Contact: dailog.software@gmail.com
