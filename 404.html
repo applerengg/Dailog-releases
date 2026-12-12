@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/Dailog-releases/favicon.svg" />
+    <link rel="manifest" href="/Dailog-releases/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/Dailog-releases/icons/apple-touch-icon.png" />
+    <meta name="theme-color" content="#a0c8c8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dailog</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash (and colour the phone's status bar to match).
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('dailog.theme') === 'dark' ? 'dark' : 'classic'
+      } catch {
+        document.documentElement.dataset.theme = 'classic'
+      }
+      if (document.documentElement.dataset.theme === 'dark')
+        document.querySelector('meta[name="theme-color"]').content = '#0e1515'
+    </script>
+    <script type="module" crossorigin src="/Dailog-releases/assets/index-DLhAyXYI.js"></script>
+    <link rel="stylesheet" crossorigin href="/Dailog-releases/assets/index-D4FdAsT8.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
